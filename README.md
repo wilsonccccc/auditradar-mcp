@@ -1,5 +1,7 @@
 # AuditRadar MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-compserver66-auditradar-mcp-1436bcd1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-compserver66-auditradar-mcp-1436bcd1)
+
 [![Verified by AuditRadar](https://auditradar.io/badge/auditradar.io.svg)](https://auditradar.io)
 [![AuditRadar MCP server](https://glama.ai/mcp/servers/compserver66/auditradar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/compserver66/auditradar-mcp)
 
